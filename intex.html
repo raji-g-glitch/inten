@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Smiling Trip</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --primary:#003366;
+  --accent:#e63946;
+  --light:#f5f7fa;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#fff;
+  padding-top:110px;
+}
+
+/* MARQUEE */
+.marquee{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#ffe6f2;
+  color:#b8005c;
+  font-weight:700;
+  padding:8px;
+  z-index:1001;
+}
+
+/* NAVBAR */
+#contact {
+  position: relative;
+  z-index: 10;
+}
+
+nav{
+  position:fixed;
+  top:38px;
+  width:100%;
+  background:rgba(0,0,0,0.85);
+  z-index:1000;
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  justify-content:center;
+  padding:12px 0;
+}
+nav ul li{
+  margin:0 15px;
+}
+nav ul li a{
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+}
+nav ul li a:hover{
+  color:#ffcc00;
+}
+
+/* SECTIONS */
+section{
+  padding:80px 10%;
+}
+h2{
+  text-align:center;
+  color:var(--primary);
+  margin-bottom:30px;
+}
+
+/* HOME */
+#home{
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+  url("https://images.unsplash.com/photo-1545048702-79362596cdc9");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+#home h1{
+  color:#ff4fa3;
+  font-size:56px;
+}
+#home p{
+  color:white;
+  margin:15px 0 25px;
+  font-size:20px;
+}
+
+/* BUTTON */
+.btn{
+  background:var(--accent);
+  color:white;
+  padding:14px 32px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:700;
+  display:inline-block;
+}
+.btn:hover{
+  background:#c62828;
+}
+
+/* ABOUT */
+#about{
+  background:#f9f9f9;
+  text-align:center;
+  line-height:1.8;
+}
+
+/* PACKAGES */
+.packages{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+.card{
+  background:white;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 6px 15px rgba(0,0,0,.15);
+}
+.card img{
+  width:100%;
+  height:190px;
+  object-fit:cover;
+}
+.card h3{
+  padding:12px;
+}
+.card p{
+  padding:0 12px 10px;
+}
+.price{
+  color:var(--accent);
+  font-weight:700;
+}
+
+/* FACILITIES */
+#facilities{
+  background:#ecfff3;
+}
+.facility-box{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+details{
+  background:white;
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,.12);
+}
+
+/* FORMS */
+form{
+  max-width:520px;
+  margin:auto;
+}
+input,textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+button{
+  width:100%;
+  padding:14px;
+  background:var(--primary);
+  color:white;
+  border:none;
+  font-size:16px;
+  cursor:pointer;
+}
+button:hover{
+  background:#002244;
+}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:18px;
+}
+.gallery img{
+  width:100%;
+  height:190px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+/* FOOTER */
+footer{
+  background:var(--primary);
+  color:white;
+  text-align:center;
+  padding:18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="marquee">
+<marquee>🎄 CHRISTMAS SPECIAL OFFER 🎄 | FLAT 30% DISCOUNT | Book Now</marquee>
+</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#packages">Packages</a></li>
+<li><a href="#facilities">Facilities</a></li>
+<li><a href="#book">Book</a></li>
+<li><a href="#feedback">Feedback</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home">
+<div>
+<h1>HAPPY SMILING TRIP</h1>
+<p>Good Refreshment • Enjoyment • Happy Travel</p>
+<a href="#packages" class="btn">Explore Tours</a>
+</div>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>We provide joyful, safe and memorable travel experiences for every tourist.</p>
+<a href="#book" class="btn">Book Now</a>
+</section>
+
+<section id="packages">
+<h2>Hill Station Packages</h2>
+<div class="packages">
+<div class="card">
+<img src="https://www.adotrip.com/public/images/blogs/master_images/6899af5b0da03-Places%20to%20Visit%20in%20Ooty.jpg">
+<h3>Ooty</h3>
+<p>3 Days / 2 Nights</p>
+<p class="price">₹8,999</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1637066742971-726bee8d9f56">
+<h3>Munnar</h3>
+<p>3 Days / 2 Nights</p>
+<p class="price">₹9,999</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2">
+<h3>Kerala</h3>
+<p>3 Days / 2 Nights</p>
+<p class="price">₹8,499</p>
+</div>
+</div>
+</section>
+
+<section id="book">
+<h2>🎄 Christmas Offer – 30% OFF</h2>
+<form id="bookingForm">
+<input type="text" id="bname" placeholder="Name" required>
+<input type="email" id="bemail" placeholder="Email" required>
+<input type="tel" id="bphone" placeholder="Phone" required>
+<textarea id="bdetails" rows="3" placeholder="Tour Details" required></textarea>
+<button type="submit">Book Now</button>
+</form>
+</section>
+
+<section id="feedback">
+<h2>Tourist Feedback</h2>
+<form id="feedbackForm">
+<input type="text" id="fname" placeholder="Name" required>
+<textarea id="ffeedback" rows="4" placeholder="Your Feedback" required></textarea>
+<button type="submit">Submit</button>
+</form>
+</section>
+
+<section id="gallery">
+<h2>Travel Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750">
+<img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66">
+<img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad">
+</div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+
+  <form id="contactForm">
+    <input type="text" id="cname" placeholder="Name" required>
+    <input type="email" id="cemail" placeholder="Email" required>
+    <textarea id="cmessage" rows="3" placeholder="Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+</section>
+
+
+<footer>
+© 2025 Happy Smiling Trip | Smile & Travel
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // BOOKING FORM
+  document.getElementById("bookingForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    fetch("http://localhost:5000/book", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: document.getElementById("bname").value,
+        email: document.getElementById("bemail").value,
+        phone: document.getElementById("bphone").value,
+        details: document.getElementById("bdetails").value
+      })
+    })
+    .then(res => res.text())
+    .then(msg => alert(msg));
+  });
+
+  // FEEDBACK FORM
+  document.getElementById("feedbackForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    fetch("http://localhost:5000/feedback", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: document.getElementById("fname").value,
+        feedback: document.getElementById("ffeedback").value
+      })
+    })
+    .then(res => res.text())
+    .then(msg => alert(msg));
+  });
+
+  // CONTACT FORM
+  document.getElementById("contactForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    fetch("http://localhost:5000/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: document.getElementById("cname").value,
+        email: document.getElementById("cemail").value,
+        message: document.getElementById("cmessage").value
+      })
+    })
+    .then(res => res.text())
+    .then(msg => alert(msg));
+  });
+
+});
+</script>
+
+</body>
+</html>
+
